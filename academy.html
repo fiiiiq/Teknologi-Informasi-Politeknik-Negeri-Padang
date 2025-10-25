@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TI</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <style>
+      body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+      main {
+        flex: 1;
+      }
+      .footer-logo {
+        width: 150px;
+      }
+      .social-icons a {
+        display: inline-block;
+        width: 36px;
+        height: 36px;
+        line-height: 36px;
+        text-align: center;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.1);
+        transition: all 0.3s;
+      }
+      .social-icons a:hover {
+        background-color: #0d6efd;
+        transform: translateY(-3px);
+      }
+      footer ul.list-unstyled li {
+        margin-bottom: 8px;
+        transition: color 0.3s;
+      }
+      footer ul.list-unstyled li:hover {
+        color: #0d6efd;
+        cursor: pointer;
+      }
+      .academy-image {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+      }
+    </style>
+  </head>
+  <body>
+    <!--NAVBAR 1-->
+    <nav class="navbar navbar-expand-lg bg-primary">
+      <div class="container-fluid">
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto me-5 text-white">
+            <li class="nav-item me-3">
+              <a href="https://facebook.com" target="_blank" class="text-white">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+            </li>
+            <li class="nav-item me-3">
+              <a
+                href="https://instagram.com"
+                target="_blank"
+                class="text-white"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+            </li>
+            <li class="nav-item me-3">
+              <a href="https://youtube.com" target="_blank" class="text-white">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </li>
+            <li class="nav-item me-3">
+              <a href="#" class="text-white">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!--Navbar 2-->
+    <nav class="navbar navbar-expand-lg bg-dark py-3" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="#"><b></b></a>
+        <img
+          src="img/1.png"
+          alt="Logo"
+          width="280"
+          height="50"
+          class="d-inline-block align-text-top mx-5"
+        />
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Profil
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="profil1.html">Sejarah</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="profil2.html">Visi Misi</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="profil3.html"
+                    >Tujuan Strategis</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="profil4.html"
+                    >Sasaran Strategis</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="profil5.html"
+                    >Struktur Organisasi</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <a class="nav-link active" aria-current="page" href="prodi.html"
+              >Program Studi</a
+            >
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Akademik
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="akademik1.html">Akreditasi</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="akademik2.html"
+                    >Kalender Akademik</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="akademik3.html"
+                    >Prestasi Mahasiswa</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Penelitian & Kerjasama
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="jurnal.html">Jurnal</a></li>
+                <li>
+                  <a class="dropdown-item" href="academy.html">Academy</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Hubungi Kami
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="admin.html">Admin</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!--Main Content-->
+    <main class="container">
+      <div class="container mt-3 mb-4 text-center">
+        <h3>Academy</h3>
+      </div>
+
+      <div class="row justify-content-center mb-5">
+        <div class="col-12">
+          <img src="img/penelitian/2.png" alt="Academy" class="academy-image" />
+        </div>
+      </div>
+    </main>
+
+    <!--Footer-->
+    <footer class="bg-dark text-white pt-5 pb-4 mt-auto">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <img src="img/2.png" alt="Logo TI" class="footer-logo mb-3" />
+            <p>
+              Kampus Politeknik Negeri Padang<br />
+              Limau Manis, Padang<br />
+              Kode Pos: 25176<br />
+              Phone: 0751-72590
+            </p>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="fw-bold mb-3">OUR ACADEMY</h6>
+            <ul class="list-unstyled">
+              <li>MikroTik Academy</li>
+              <li>RedHat Academy</li>
+              <li>Oracle Academy</li>
+              <li>AWS Educate</li>
+              <li>Cisco Networking Academy</li>
+              <li>Microsoft IT Academy</li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="fw-bold mb-3">USEFUL LINKS</h6>
+            <ul class="list-unstyled">
+              <li>Academy</li>
+              <li>Akreditasi</li>
+              <li>Fasilitas</li>
+              <li>Jurnal</li>
+              <li>Saran & Masukan</li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h6 class="fw-bold mb-3">FOLLOW US</h6>
+            <div class="social-icons">
+              <a href="https://facebook.com" class="me-2 text-white">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://instagram.com" class="me-2 text-white">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="https://youtube.com" class="text-white">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3" />
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start">
+            <small
+              >© 2025 Jurusan Teknologi Informasi - Politeknik Negeri
+              Padang</small
+            >
+          </div>
+          <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+            <div class="social-icons">
+              <a href="https://facebook.com" class="me-2 text-white">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="https://instagram.com" class="me-2 text-white">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="https://youtube.com" class="text-white">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
